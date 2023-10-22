@@ -7,8 +7,14 @@ This application for the traditional game - [GoBang](https://en.wikipedia.org/wi
 * Below is the main GUI. User can click "开始" to start a new game.
 ![MainGUI](https://github.com/houxiangxiang/GoBang/blob/main/WikiResource/main.png)
 
+* Below is the GUI when playing the game.
+![PlayingGUI](https://github.com/houxiangxiang/GoBang/blob/main/WikiResource/playing.png)
+** Step details are shown;
+** Playing times are shown.
 
-# Start
+# Basic functions
+
+# Start to setup dev environment
 For people who want to study this application, here is about how to start.
 
 * Clone the repository locally;
