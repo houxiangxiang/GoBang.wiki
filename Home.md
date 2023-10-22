@@ -8,12 +8,15 @@ This application for the traditional game - [GoBang](https://en.wikipedia.org/wi
 ![MainGUI](https://github.com/houxiangxiang/GoBang/blob/main/WikiResource/main.png)
 
 * Below is the GUI when playing the game.
-> Step details are shown;
-> Playing times are shown.
-
 ![PlayingGUI](https://github.com/houxiangxiang/GoBang/blob/main/WikiResource/playing.png)
 
 # Basic functions
+* User can play GoBang game with computer;
+* User can select different difficulty levels;
+* User can withdraw;
+* User can select to start with black chessman or with white chessman;
+* Step details and time are shown;
+* Steps can be saved and can be loaded later.
 
 # Start to setup dev environment
 For people who want to study this application, here is about how to start.
@@ -25,3 +28,5 @@ For people who want to study this application, here is about how to start.
 # Algorithm
 
 # Todo list 
+* Improve algorithm; 
+* Show scores to estimate the status in real-time.
