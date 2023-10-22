@@ -9,8 +9,8 @@ This application for the traditional game - [GoBang](https://en.wikipedia.org/wi
 
 * Below is the GUI when playing the game.
 ![PlayingGUI](https://github.com/houxiangxiang/GoBang/blob/main/WikiResource/playing.png)
-** Step details are shown;
-** Playing times are shown.
+> Step details are shown;
+> Playing times are shown.
 
 # Basic functions
 
